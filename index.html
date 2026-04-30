@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>志木キッチンカー GO MAP</title>
+
+  <!-- OGP / SNS表示用 -->
+  <meta property="og:title" content="志木キッチンカー GO MAP">
+  <meta property="og:description" content="志木市のキッチンカーは今どこ？今日のご飯が見つかるリアルタイム地図。">
+  <meta property="og:image" content="https://drive.google.com/thumbnail?id=1zcQqzRT2rV9GCW9sk4nISiM1ubH0qQ5U&sz=w1200">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="志木キッチンカー GO MAP">
+
+  <!-- X / Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="志木キッチンカー GO MAP">
+  <meta name="twitter:description" content="志木市のキッチンカーは今どこ？今日のご飯が見つかるリアルタイム地図。">
+  <meta name="twitter:image" content="https://drive.google.com/thumbnail?id=1zcQqzRT2rV9GCW9sk4nISiM1ubH0qQ5U&sz=w1200">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+      background: #f2f5f8;
+      color: #222;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      min-height: 100vh;
+    }
+
+    .hero img {
+      width: 100%;
+      display: block;
+    }
+
+    .content {
+      padding: 28px 22px 36px;
+    }
+
+    .label {
+      display: inline-block;
+      background: #fff3e0;
+      color: #e65100;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 30px;
+      line-height: 1.35;
+      margin: 0 0 16px;
+      color: #004ea2;
+      letter-spacing: 0.02em;
+    }
+
+    .lead {
+      font-size: 19px;
+      line-height: 1.85;
+      font-weight: 700;
+      margin: 0 0 22px;
+    }
+
+    .box {
+      background: #f7fbff;
+      border: 2px solid #dbeeff;
+      border-radius: 18px;
+      padding: 18px;
+      margin: 22px 0;
+    }
+
+    .box-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: #004ea2;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+      font-size: 17px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+      text-decoration: none;
+      background: #004ea2;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 900;
+      padding: 18px 16px;
+      border-radius: 16px;
+      margin-top: 26px;
+      box-shadow: 0 8px 18px rgba(0, 78, 162, 0.25);
+    }
+
+    .btn-sub {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+      text-decoration: none;
+      background: #ff7a00;
+      color: #fff;
+      font-size: 19px;
+      font-weight: 900;
+      padding: 16px;
+      border-radius: 14px;
+      margin-top: 14px;
+    }
+
+    .note {
+      margin-top: 20px;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #666;
+      text-align: center;
+    }
+
+    .footer {
+      text-align: center;
+      color: #777;
+      font-size: 13px;
+      padding: 24px 16px 34px;
+      background: #f2f5f8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <div class="hero">
+      <img src="https://drive.google.com/thumbnail?id=1zcQqzRT2rV9GCW9sk4nISiM1ubH0qQ5U&sz=w1600" alt="志木キッチンカー GO MAP">
+    </div>
+
+    <div class="content">
+      <div class="label">志木市のキッチンカー情報</div>
+
+      <h1>志木キッチンカー<br>GO MAP</h1>
+
+      <p class="lead">
+        志木市のキッチンカーは今どこ？<br>
+        今日の出店場所・時間・お店の情報を、見やすくまとめて届けます。
+      </p>
+
+      <div class="box">
+        <div class="box-title">ここを見れば、今日の出店が分かる</div>
+        <p>
+          市役所前、いろは親水公園、イベント会場など、志木で出店しているキッチンカー情報を確認できます。
+        </p>
+      </div>
+
+      <div class="box">
+        <div class="box-title">店主さんも投稿できます</div>
+        <p>
+          店名、場所、時間、メッセージを入れるだけ。今日の出店情報を志木の人に届けられます。
+        </p>
+      </div>
+
+      <!-- ここだけGASの公開URLに差し替え -->
+      <a class="btn" href="GAS_URL" target="_blank" rel="noopener">
+        GO MAPを見る
+      </a>
+
+      <!-- 投稿パネル用。不要ならこのボタンは消してOK -->
+      <a class="btn-sub" href="GAS_URL?p=s" target="_blank" rel="noopener">
+        店主さん投稿パネル
+      </a>
+
+      <div class="note">
+        SNSでシェアするときは、このページのURLをコピーして投稿してください。
+      </div>
+    </div>
+
+    <div class="footer">
+      志木キッチンカー GO MAP
+    </div>
+
+  </div>
+</body>
+</html>
